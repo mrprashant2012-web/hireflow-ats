@@ -1,0 +1,17 @@
+.env*
+*.sqlite*
+*.db
+data/
+node_modules/
+.venv/
+.vercel/
+__pycache__/
+.ruff_cache/
+*.log
+*.pyc
+tests/
+src/
+package.json
+package-lock.json
+requirements-test.txt
+README.md
